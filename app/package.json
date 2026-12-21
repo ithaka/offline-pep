@@ -18,7 +18,7 @@
     "lodash": "^4.17.15",
     "material-design-icons": "^3.0.1",
     "nuxt": "^4.4.7",
-    "papaparse": "^5.1.1",
+    "papaparse": "^5.7.1",
     "pdfvuer": "^1.10.0",
     "print-js": "^1.6.0",
     "sass": "^1.77.0",
